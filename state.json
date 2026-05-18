@@ -1,0 +1,66 @@
+{
+  "version": 8,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "redactor.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "rules.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "io_manager.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "config_manager.py": {
+      "name": "config_manager.py",
+      "module": "config",
+      "status": "completed",
+      "dependencies": [
+        "rules.py",
+        "io_manager.py"
+      ],
+      "failures": 1
+    },
+    "rule_presets.py": {
+      "name": "rule_presets.py",
+      "module": "rules",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "reporting.py": {
+      "name": "reporting.py",
+      "module": "reporting",
+      "status": "completed",
+      "dependencies": [
+        "redactor.py",
+        "io_manager.py"
+      ],
+      "failures": 1
+    },
+    "recursive_io.py": {
+      "name": "recursive_io.py",
+      "module": "io",
+      "status": "completed",
+      "dependencies": [
+        "io_manager.py"
+      ],
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-05-18T14:39:54.312498"
+}
